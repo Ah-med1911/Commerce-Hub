@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Commerce-Hub/',
   plugins: [
     tailwindcss(), // 2. Add it here
     react(),
